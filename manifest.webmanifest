@@ -1,0 +1,20 @@
+{
+  "name": "Kavall | Cache-cache géolocalisé France",
+  "short_name": "Kavall",
+  "description": "Jeu de cache-cache géolocalisé grandeur nature en France (Transports & Marche ou 100 % Voiture) avec carte tactique Zero-Spoiler.",
+  "start_url": "/",
+  "scope": "/",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#F6F4EE",
+  "theme_color": "#0F1E2E",
+  "lang": "fr",
+  "icons": [
+    {
+      "src": "/icons/icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}
